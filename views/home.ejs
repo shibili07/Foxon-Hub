@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Europe Fair Carousel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/css/home.css">
+    <style>
+        .carousel-container-reviews {
+            position: relative;
+            overflow: hidden;
+        }
+       
+        .carousel-track {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+       
+        .review-card {
+            min-width: 100%;
+            transition: all 0.3s ease;
+        }
+       
+        @media (min-width: 768px) {
+            .review-card {
+                min-width: 50%;
+            }
+        }
+       
+        @media (min-width: 1024px) {
+            .review-card {
+                min-width: 33.333%;
+            }
+        }
+       
+        .indicator {
+            transition: all 0.3s ease;
+        }
+       
+        .indicator.active {
+            background-color: #3b82f6;
+            width: 2rem;
+        }
+       
+        .partner-logo {
+            transition: all 0.3s ease;
+        }
+       
+        .partner-logo:hover {
+            transform: scale(1.5);
+        }
+       
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+       
+        .fade-in {
+            animation: fadeIn 0.6s ease-out;
+        }
+    </style>
+</head>
+
+<body class="font-sans bg-white">
+    <header class="m-2 sm:m-4 md:m-6 lg:m-8 mb-6 sm:mb-8 md:mb-10 lg:mb-10 relative z-50">
+        <%- include('partials/header') %>
+    </header>
+    <br>
+    <section>
+    <div class="max-w-[1600px] mx-auto px-4 py-6 sm:px-6 sm:py-8 md:py-12 lg:py-16 mt-2 sm:mt-3">
+        <div class="carousel-container relative z-0 overflow-hidden rounded-2xl">
+            <div class="carousel-inner relative overflow-hidden rounded-2xl">
+
+                <!-- Slide 1 -->
+                <div class="carousel-slide active rounded-2xl" data-slide="0">
+                    <div
+                        class="grid grid-cols-1 sm:grid-cols-2 gap-8 p-6 sm:p-8 md:p-10 lg:p-12 items-center bg-white/60 w-full h-full rounded-2xl">
+                        <div class="space-y-6">
+
+                            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+                                <span class="text-gray-900">Explore the</span>
+                                <span class="bg-clip-text text-transparent"
+                                    style="background-image: linear-gradient(90deg, #1e3a8a, #2563eb, #06b6d4);"> Europe
+                                    Fair</span><br>
+                                <span class="text-gray-900">Top Universities</span><br>
+                                <span class="text-gray-900">Coming to Your City!</span>
+                            </h1>
+                            <p class="text-gray-600 text-base sm:text-lg">
+                                Meet representatives from top universities across France, Germany, Ireland, and Spain at the Europe Fair!
+Explore study programs, scholarships, and career opportunities directly with university experts.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span
+                                    class="px-3 py-1 rounded-full text-sm bg-blue-50 text-blue-700 border border-blue-100">Free
+                                    Entry</span>
+                                <span
+                                    class="px-3 py-1 rounded-full text-sm bg-blue-50 text-blue-700 border border-blue-100">Scholarship
+                                    Guidance</span>
+                                <span
+                                    class="px-3 py-1 rounded-full text-sm bg-blue-50 text-blue-700 border border-blue-100">On-spot
+                                    Counseling</span>
+                            </div>
+                            <div class="flex flex-wrap gap-4">
+                                <button
+                                    class="bg-gradient-to-r from-blue-700 to-cyan-500 hover:opacity-95 text-white px-6 sm:px-8 py-3 rounded-lg font-semibold shadow-md transition">
+                                    More Details
+                                </button>
+                                <button
+                                    class="border-2 border-blue-500 text-blue-700 hover:bg-blue-50 px-6 sm:px-8 py-3 rounded-lg font-semibold flex items-center gap-2 transition">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                        <path
+                                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884" />
+                                    </svg>
+                                    WhatsApp
+                                </button>
+                            </div>
+                        </div>
+                        <div class="relative h-full">
+                            <div class="relative rounded-2xl overflow-hidden shadow-2xl h-full">
+                                <img src="https://res.cloudinary.com/dppep2qcp/image/upload/v1759916283/jeshoots-com-mSESwdMZr-A-unsplash_kqdvmb.jpg" alt="Europe Fair"
+                                    class="image-placeholder">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent rounded-2xl">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-slide rounded-2xl" data-slide="1">
+                    <div
+                        class="grid grid-cols-1 sm:grid-cols-2 gap-8 p-6 sm:p-8 md:p-10 lg:p-12 items-center bg-white/60 w-full h-full rounded-2xl">
+                        <div class="space-y-6">
+
+                            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+                                <span class="text-gray-900">Discover Your</span>
+                                <span class="bg-clip-text text-transparent"
+                                    style="background-image: linear-gradient(90deg, #1e3a8a, #2563eb, #06b6d4);"> Future
+                                    Career</span><br>
+                                <span class="text-gray-900">in Europe</span>
+                            </h1>
+                            <p class="text-gray-600 text-base sm:text-lg">
+                                Step into a world of opportunities with Foxon Hub! We guide you through selecting top European universities, securing scholarships, and shaping your dream career abroad.
+Our team makes the process smooth, transparent, and stress-free, so you can focus on your future.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span
+                                    class="px-3 py-1 rounded-full text-sm bg-blue-50 text-blue-700 border border-blue-100">Career
+                                    Coaching</span>
+                                <span
+                                    class="px-3 py-1 rounded-full text-sm bg-blue-50 text-blue-700 border border-blue-100">Scholarship
+                                    Roadmap</span>
+                                <span
+                                    class="px-3 py-1 rounded-full text-sm bg-blue-50 text-blue-700 border border-blue-100">Application
+                                    Review</span>
+                            </div>
+                            <div class="flex flex-wrap gap-4">
+                                <button
+                                    class="bg-gradient-to-r from-blue-700 to-cyan-500 hover:opacity-95 text-white px-6 sm:px-8 py-3 rounded-lg font-semibold shadow-md transition">
+                                    Register Now
+                                </button>
+                                <button
+                                    class="border-2 border-blue-500 text-blue-700 hover:bg-blue-50 px-6 sm:px-8 py-3 rounded-lg font-semibold transition">
+                                    Learn More
+                                </button>
+                            </div>
+                        </div>
+                        <div class="relative h-full">
+                            <div class="relative rounded-2xl overflow-hidden shadow-2xl h-full">
+                                <img src="https://res.cloudinary.com/dppep2qcp/image/upload/v1759916283/geojango-maps-CWbbJW_7Fsw-unsplash_mc0nxx.jpg" alt="Europe Fair"
+                                    class="image-placeholder">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent rounded-2xl">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-slide rounded-2xl" data-slide="2">
+                    <div
+                        class="grid grid-cols-1 sm:grid-cols-2 gap-8 p-6 sm:p-8 md:p-10 lg:p-12 items-center bg-white/60 w-full h-full rounded-2xl">
+                        <div class="space-y-6 text-center sm:text-left max-w-2xl">
+
+                            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight">
+                                <span class="text-gray-900">Get Your Study Visa with </span><br>
+                                <span class="bg-clip-text text-transparent"
+                                    style="background-image: linear-gradient(90deg, #1e3a8a, #2563eb, #06b6d4);">Foxon
+                                    Hub</span>
+                            </h1>
+                            <p class="text-gray-600 text-base sm:text-lg max-w-xl">
+                                Start your global education journey with Foxon Hub! We provide expert guidance on study visas, document assistance, and scholarships.
+                                From choosing the right university to submitting flawless paperwork, we make the entire process smooth and stress-free.
+                            </p>
+                            <div class="flex flex-wrap justify-center sm:justify-start gap-4">
+                                <button
+                                    class="bg-gradient-to-r from-blue-700 to-cyan-500 hover:opacity-95 text-white px-6 sm:px-8 py-3 rounded-lg font-semibold shadow-md transition focus:outline-none focus:ring-2 focus:ring-blue-400">
+                                    Book Consultation
+                                </button>
+                                <button
+                                    class="border-2 border-blue-500 text-blue-700 hover:bg-blue-50 px-6 sm:px-8 py-3 rounded-lg font-semibold transition focus:outline-none focus:ring-2 focus:ring-blue-200">
+                                    View Schedule
+                                </button>
+                            </div>
+                        </div>
+                        <div class="relative h-full">
+                            <div class="relative rounded-2xl overflow-hidden shadow-2xl h-full">
+                                <img src="https://res.cloudinary.com/dppep2qcp/image/upload/v1759916283/Blue_and_White_Modern_Student_Study_Visa_Services_Instagram_Post_2_Edited_aygdkr.png"
+                                    alt="Europe Fair" class="image-placeholder">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent rounded-2xl">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dots Navigation -->
+            <div class="absolute bottom-4 sm:bottom-6 left-1/2 transform -translate-x-1/2 flex gap-3 z-10">
+                <button class="dot w-3 h-3 rounded-full bg-gray-400" data-slide="0"></button>
+                <button class="dot w-3 h-3 rounded-full bg-gray-400" data-slide="1"></button>
+                <button class="dot w-3 h-3 rounded-full bg-gray-400" data-slide="2"></button>
+            </div>
+        </div>
+    </div>
+    </section> 
+    
+    <div class="bg-white min-h-screen py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <!-- Header Section -->
+            <div class="text-center mb-16 animate-fade-in-up">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6 gradient-text">
+                    Explore Our Services
+                </h1>
+                <p class="text-gray-600 text-lg md:text-xl max-w-3xl mx-auto">
+                    Our visa experts guide you through every step of the process.
+                    We ensure a smooth, hassle-free journey from application to approval.
+                </p>
+            </div>
+    
+            <!-- Course Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Course Card 1 -->
+                <div class="course-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center overflow-hidden">
+                        <img 
+                          class="w-full h-full object-cover" 
+                          src="https://t3.ftcdn.net/jpg/04/87/03/28/360_F_487032897_YPUzYHSUASN9H4gQO5eYlimPShG06krG.webp" 
+                          alt="CV image">
+                      </div>
+                      
+                    <div class="p-6">
+                        <span class="inline-block bg-blue-100 text-blue-600 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+                            Career Services
+                        </span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">CV CREATION</h3>
+                        <p class="text-gray-600 mb-4">
+                            Professional CV Specialist – Creating ATS-optimized, impactful resumes that secure interviews.
+                        </p>
+                        
+                        <button class="btn-primary w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+    
+                <!-- Course Card 2 -->
+                <div class="course-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center overflow-hidden">
+                        <img 
+                          class="w-full h-full object-cover" 
+                          src="https://plus.unsplash.com/premium_photo-1661501312821-a2e9425c6b3a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8YWlycG9ydCUyMGFycml2YWx8ZW58MHx8MHx8fDA%3D" 
+                          alt="CV image">
+                      </div>
+                    <div class="p-6">
+                        <span class="inline-block bg-indigo-100 text-indigo-600 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+                            Travel & Hospitality Services
+                        </span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Arrivel Services</h3>
+                        <p class="text-gray-600 mb-4">
+                            Providing smooth and reliable arrival assistance, including airport pickups and guest support.
+                        </p>
+                        
+                        <button class="btn-primary w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+    
+                <!-- Course Card 3 -->
+                <div class="course-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center overflow-hidden">
+                        <img 
+                          class="w-full h-full object-cover" 
+                          src="https://images.unsplash.com/photo-1586441133374-ed1cb4007a47?q=80&w=1469&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                          alt="CV image">
+                      </div>
+                    <div class="p-6">
+                        <span class="inline-block bg-cyan-100 text-cyan-600 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+                            Travel & Tourism
+                        </span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Travel Essentials</h3>
+                        <p class="text-gray-600 mb-4">
+                            Assisting with hassle-free booking of flights, trains, and bus tickets.
+                        </p>
+                        
+                        <button class="btn-primary w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+    
+                <!-- Course Card 4 -->
+                <div class="course-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center overflow-hidden">
+                        <img 
+                          class="w-full h-full object-cover" 
+                          src="https://plus.unsplash.com/premium_photo-1664297745122-1f52b1e94828?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTN8fG9mZmljaWFsJTIwZG9jdW1lbnR8ZW58MHx8MHx8fDA%3D" 
+                          alt="CV image">
+                      </div>
+                    <div class="p-6">
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+                            Legal / Official Documentation
+                        </span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Document Assistance</h3>
+                        <p class="text-gray-600 mb-4">
+                            Helping clients prepare, review, and manage official and professional documents efficiently.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm text-gray-500"></span>
+                            <br>
+                            <span class="text-sm text-gray-500"></span>
+                        </div>
+                        <button class="btn-primary w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+    
+                <!-- Course Card 5 -->
+                <div class="course-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center overflow-hidden">
+                        <img 
+                          class="w-full h-full object-cover" 
+                          src="https://images.unsplash.com/photo-1631367095683-d311812cce5e?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                          alt="CV image">
+                      </div>
+                    <div class="p-6">
+                        <span class="inline-block bg-pink-100 text-pink-600 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+                            Translation & Language Services
+                        </span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Certificate Translation</h3>
+                        <p class="text-gray-600 mb-4">
+                            Providing accurate, certified translations of official certificates for legal and professional use.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm text-gray-500"></span>
+                            <span class="text-sm text-gray-500"></span>
+                        </div>
+                        <button class="btn-primary w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+    
+                <!-- Course Card 6 -->
+                <div class="course-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center overflow-hidden">
+                        <img 
+                          class="w-full h-full object-cover" 
+                          src="https://images.unsplash.com/photo-1454496406107-dc34337da8d6?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                          alt="CV image">
+                      </div>
+                    <div class="p-6">
+                        <span class="inline-block bg-green-100 text-green-600 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+                            Travel & Immigration Services
+                        </span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Visa Assistance</h3>
+                        <p class="text-gray-600 mb-4">
+                            Helping clients with visa applications, documentation, and approval processes efficiently.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm text-gray-500"></span>
+                            <span class="text-sm text-gray-500"></span>
+                        </div>
+                        <button class="btn-primary w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- CTA Section -->
+            <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
+                    Ready to Explore Our Services?
+                </h2>
+                <p class="text-gray-600 text-lg mb-8 max-w-2xl mx-auto">
+                    Join thousands of clients already improving their careers with us. Get instant access to all CV, visa, and document services with our flexible plans.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="btn-primary bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 px-8 rounded-lg text-lg">
+                        View All Services
+                    </button>
+                    <button class="bg-gray-100 hover:bg-gray-200 text-gray-800 font-semibold py-4 px-8 rounded-lg text-lg transition-all">
+                        Contact Us
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reviews Section -->
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12 fade-in">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">What Our Clients Say</h2>
+                <p class="text-gray-600 text-lg">Trusted by thousands of satisfied customers worldwide</p>
+            </div>
+           
+            <!-- Carousel Container -->
+            <div class="carousel-container-reviews mb-8" id="carousel">
+                <div class="carousel-track" id="carouselTrack">
+                    <!-- Review Card 1 -->
+                    <div class="review-card px-4">
+                        <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300 h-full border border-gray-100">
+                            <div class="flex items-center mb-6">
+                                <img src="https://i.pravatar.cc/150?img=1" alt="Sarah Johnson" class="w-16 h-16 rounded-full object-cover border-4 border-blue-100">
+                                <div class="ml-4">
+                                    <h3 class="font-bold text-gray-800 text-lg">Sarah Johnson</h3>
+                                    <p class="text-gray-500 text-sm">Marketing Director at TechCorp</p>
+                                </div>
+                            </div>
+                            <div class="flex mb-4">
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                            </div>
+                            <p class="text-gray-600 leading-relaxed">"The service exceeded our expectations. Professional, reliable, and incredibly effective. Our team productivity has increased by 40% since we started using their platform."</p>
+                        </div>
+                    </div>
+                   
+                    <!-- Review Card 2 -->
+                    <div class="review-card px-4">
+                        <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300 h-full border border-gray-100">
+                            <div class="flex items-center mb-6">
+                                <img src="https://i.pravatar.cc/150?img=12" alt="Michael Chen" class="w-16 h-16 rounded-full object-cover border-4 border-blue-100">
+                                <div class="ml-4">
+                                    <h3 class="font-bold text-gray-800 text-lg">Michael Chen</h3>
+                                    <p class="text-gray-500 text-sm">CEO at InnovateLab</p>
+                                </div>
+                            </div>
+                            <div class="flex mb-4">
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                            </div>
+                            <p class="text-gray-600 leading-relaxed">"Outstanding quality and exceptional customer support. They went above and beyond to ensure our project was successful. Highly recommended for any business looking to scale."</p>
+                        </div>
+                    </div>
+                   
+                    <!-- Review Card 3 -->
+                    <div class="review-card px-4">
+                        <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300 h-full border border-gray-100">
+                            <div class="flex items-center mb-6">
+                                <img src="https://i.pravatar.cc/150?img=5" alt="Emily Rodriguez" class="w-16 h-16 rounded-full object-cover border-4 border-blue-100">
+                                <div class="ml-4">
+                                    <h3 class="font-bold text-gray-800 text-lg">Emily Rodriguez</h3>
+                                    <p class="text-gray-500 text-sm">Product Manager at DigitalWave</p>
+                                </div>
+                            </div>
+                            <div class="flex mb-4">
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                            </div>
+                            <p class="text-gray-600 leading-relaxed">"A game-changer for our business operations. The intuitive interface and powerful features have streamlined our workflow tremendously. Worth every penny!"</p>
+                        </div>
+                    </div>
+                   
+                    <!-- Review Card 4 -->
+                    <div class="review-card px-4">
+                        <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300 h-full border border-gray-100">
+                            <div class="flex items-center mb-6">
+                                <img src="https://i.pravatar.cc/150?img=33" alt="David Thompson" class="w-16 h-16 rounded-full object-cover border-4 border-blue-100">
+                                <div class="ml-4">
+                                    <h3 class="font-bold text-gray-800 text-lg">David Thompson</h3>
+                                    <p class="text-gray-500 text-sm">Founder at StartupHub</p>
+                                </div>
+                            </div>
+                            <div class="flex mb-4">
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                            </div>
+                            <p class="text-gray-600 leading-relaxed">"Incredible results in record time. Their platform helped us launch faster and scale efficiently. The ROI has been phenomenal and the team is always responsive."</p>
+                        </div>
+                    </div>
+                   
+                    <!-- Review Card 5 -->
+                    <div class="review-card px-4">
+                        <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300 h-full border border-gray-100">
+                            <div class="flex items-center mb-6">
+                                <img src="https://i.pravatar.cc/150?img=47" alt="Lisa Anderson" class="w-16 h-16 rounded-full object-cover border-4 border-blue-100">
+                                <div class="ml-4">
+                                    <h3 class="font-bold text-gray-800 text-lg">Lisa Anderson</h3>
+                                    <p class="text-gray-500 text-sm">Operations Director at GlobalTech</p>
+                                </div>
+                            </div>
+                            <div class="flex mb-4">
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                            </div>
+                            <p class="text-gray-600 leading-relaxed">"Best decision we made this year. The integration was seamless and the performance improvements were immediate. Our team couldn't be happier with the results."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+           
+            <!-- Carousel Indicators -->
+            <div class="flex justify-center gap-2" id="indicators">
+                <button class="indicator w-3 h-3 rounded-full bg-gray-300 active" data-index="0"></button>
+                <button class="indicator w-3 h-3 rounded-full bg-gray-300" data-index="1"></button>
+                <button class="indicator w-3 h-3 rounded-full bg-gray-300" data-index="2"></button>
+                <button class="indicator w-3 h-3 rounded-full bg-gray-300" data-index="3"></button>
+                <button class="indicator w-3 h-3 rounded-full bg-gray-300" data-index="4"></button>
+            </div>
+        </div>
+    </section>
+   
+    <!-- Business Partners Section -->
+    <section class="py-16 px-4 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12 fade-in">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Trusted Partners</h2>
+                <p class="text-gray-600 text-lg">Collaborating with industry leaders worldwide</p>
+            </div>
+           
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 items-center">
+                <!-- Partner Logo 1 -->
+                <div class="flex items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <img src="/images/p1.png" class="partner-logo h-14" alt="" >
+                </div>
+               
+                <!-- Partner Logo 2 -->
+                <div class="flex items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <img src="/images/p2.png" class="partner-logo h-14" alt="" >
+                </div>
+               
+                <!-- Partner Logo 3 -->
+                <div class="flex items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <img src="/images/p3.png" class="partner-logo h-14" alt="" >
+                </div>
+               
+                <!-- Partner Logo 4 -->
+                <div class="flex items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <img src="/images/p4.png" class="partner-logo h-14" alt="" >
+                </div>
+               
+                <!-- Partner Logo 5 -->
+                <div class="flex items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <img src="/images/p5.png" class="partner-logo h-14" alt="" >
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="bg-white min-h-screen py-16 px-4">
+        <div class="max-w-7xl mx-auto">
+            <!-- Header Section -->
+            <div class="text-center mb-16">
+                <h1 class="text-5xl font-bold text-gray-900 mb-4">
+                    Trending <span class="text-gray-900">Insights & Blogs</span>
+                </h1>
+                <div class="w-32 h-1 bg-gradient-to-r from-orange-400 to-red-500 mx-auto rounded-full"></div>
+            </div>
+    
+            <!-- Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Card 1 -->
+                <div class="bg-white rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden group">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80" 
+                             alt="Business Analytics" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-blue-600 transition-colors duration-300">
+                            Digital Marketing Trends 2025
+                        </h3>
+                        <p class="text-gray-600 mb-6 line-clamp-3">
+                            Discover the latest strategies and innovations shaping the digital marketing landscape this year.
+                        </p>
+                        <button class="px-6 py-3 border-2 border-blue-600 text-blue-600 rounded-full font-semibold hover:bg-blue-600 hover:text-white transition-all duration-300 transform hover:scale-105">
+                            Read More
+                        </button>
+                    </div>
+                </div>
+    
+                <!-- Card 2 -->
+                <div class="bg-white rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden group">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800&q=80" 
+                             alt="Team Collaboration" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-blue-600 transition-colors duration-300">
+                            AI in Business Operations
+                        </h3>
+                        <p class="text-gray-600 mb-6 line-clamp-3">
+                            Learn how artificial intelligence is transforming business processes and boosting productivity.
+                        </p>
+                        <button class="px-6 py-3 border-2 border-blue-600 text-blue-600 rounded-full font-semibold hover:bg-blue-600 hover:text-white transition-all duration-300 transform hover:scale-105">
+                            Read More
+                        </button>
+                    </div>
+                </div>
+    
+                <!-- Card 3 -->
+                <div class="bg-white rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden group">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80" 
+                             alt="Professional Development" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-blue-600 transition-colors duration-300">
+                            Remote Work Best Practices
+                        </h3>
+                        <p class="text-gray-600 mb-6 line-clamp-3">
+                            Essential tips and tools for maximizing productivity in a remote work environment.
+                        </p>
+                        <button class="px-6 py-3 border-2 border-blue-600 text-blue-600 rounded-full font-semibold hover:bg-blue-600 hover:text-white transition-all duration-300 transform hover:scale-105">
+                            Read More
+                        </button>
+                    </div>
+                </div>
+    
+            </div>
+        </div>
+    </section>
+    <footer class=" bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-gray-300 mt-8">
+        <!-- Main Footer Content -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Company Info -->
+                <div class="space-y-4">
+                    <h3 class="text-2xl font-bold text-white">Foxon Hub</h3>
+                    <p class="text-sm leading-relaxed">
+                        Your trusted partner for visa consulting and study abroad services. We help turn your international education dreams into reality.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="text-white font-semibold text-lg mb-4">Our Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-blue-400 transition-colors text-sm">Visa Consulting</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors text-sm">Study Abroad</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors text-sm">University Selection</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors text-sm">Application Support</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors text-sm">Scholarship Guidance</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors text-sm">Immigration Services</a></li>
+                    </ul>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-semibold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-blue-400 transition-colors text-sm">About Us</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors text-sm">Success Stories</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors text-sm">Our Team</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors text-sm">Blog</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors text-sm">FAQ</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors text-sm">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-white font-semibold text-lg mb-4">Contact Us</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start space-x-3">
+                            <svg class="w-5 h-5 text-blue-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            <span class="text-sm">123 Main Street, City, Country</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-blue-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            <span class="text-sm">+1 234 567 890</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-blue-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            <span class="text-sm">info@foxonhub.com</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-blue-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <span class="text-sm">Mon - Sat: 9:00 AM - 6:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="border-t border-gray-700">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+                <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+                    <p class="text-sm text-gray-400 text-center md:text-left">
+                        &copy; 2025 Foxon Hub. All rights reserved.
+                    </p>
+                    <div class="flex space-x-6 text-sm">
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors">Privacy Policy</a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors">Terms of Service</a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Homepage Carousel Script
+        document.addEventListener('DOMContentLoaded', () => {
+            const slides = document.querySelectorAll('.carousel-slide');
+            const dots = document.querySelectorAll('.dot');
+            const carouselContainer = document.querySelector('.carousel-container');
+            const slideInterval = 2000; // 3 seconds
+
+            let currentSlide = 0;
+            let autoPlayInterval = null;
+
+            function goToSlide(n) {
+                if (!slides.length) return;
+
+                slides[currentSlide].classList.remove('active');
+                dots[currentSlide]?.classList.remove('active', 'w-8');
+                dots[currentSlide]?.classList.add('w-2');
+
+                currentSlide = (n + slides.length) % slides.length;
+
+                slides[currentSlide].classList.add('active');
+                dots[currentSlide]?.classList.add('active', 'w-8');
+                dots[currentSlide]?.classList.remove('w-2');
+            }
+
+            function nextSlide() {
+                goToSlide(currentSlide + 1);
+            }
+
+            function startAutoPlay() {
+                stopAutoPlay();
+                autoPlayInterval = setInterval(nextSlide, slideInterval);
+            }
+
+            function stopAutoPlay() {
+                if (autoPlayInterval) {
+                    clearInterval(autoPlayInterval);
+                    autoPlayInterval = null;
+                }
+            }
+
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', () => {
+                    stopAutoPlay();
+                    goToSlide(index);
+                    startAutoPlay();
+                });
+            });
+
+            if (carouselContainer) {
+                carouselContainer.addEventListener('mouseenter', stopAutoPlay);
+                carouselContainer.addEventListener('mouseleave', startAutoPlay);
+
+                let touchStartX = 0;
+                carouselContainer.addEventListener('touchstart', (e) => {
+                    touchStartX = e.touches[0].clientX;
+                    stopAutoPlay();
+                });
+                carouselContainer.addEventListener('touchend', (e) => {
+                    const touchEndX = e.changedTouches[0].clientX;
+                    if (touchEndX < touchStartX - 50) {
+                        nextSlide();
+                    } else if (touchEndX > touchStartX + 50) {
+                        goToSlide(currentSlide - 1);
+                    }
+                    startAutoPlay();
+                });
+            }
+
+            goToSlide(0);
+            startAutoPlay();
+        });
+
+        // Reviews Carousel Script
+        const track = document.getElementById('carouselTrack');
+        const carousel = document.getElementById('carousel');
+        const indicators = document.querySelectorAll('.indicator');
+        let currentIndex = 0;
+        let autoSlideInterval;
+        let isPaused = false;
+       
+        function getCardsPerView() {
+            if (window.innerWidth >= 1024) return 3;
+            if (window.innerWidth >= 768) return 2;
+            return 1;
+        }
+       
+        function updateCarousel() {
+            const cardsPerView = getCardsPerView();
+            const percentage = -(currentIndex * (100 / cardsPerView));
+            track.style.transform = `translateX(${percentage}%)`;
+           
+            indicators.forEach((indicator, index) => {
+                indicator.classList.toggle('active', index === currentIndex);
+            });
+        }
+       
+        function nextSlideReviews() {
+            const totalCards = 5;
+            const cardsPerView = getCardsPerView();
+            const maxIndex = totalCards - cardsPerView;
+           
+            currentIndex = currentIndex >= maxIndex ? 0 : currentIndex + 1;
+            updateCarousel();
+        }
+       
+        function goToSlideReviews(index) {
+            currentIndex = index;
+            updateCarousel();
+        }
+       
+        function startAutoSlide() {
+            autoSlideInterval = setInterval(() => {
+                if (!isPaused) {
+                    nextSlideReviews();
+                }
+            }, 4000);
+        }
+       
+        function stopAutoSlide() {
+            clearInterval(autoSlideInterval);
+        }
+       
+        indicators.forEach((indicator) => {
+            indicator.addEventListener('click', () => {
+                const index = parseInt(indicator.getAttribute('data-index'));
+                goToSlideReviews(index);
+                stopAutoSlide();
+                startAutoSlide();
+            });
+        });
+       
+        if (carousel) {
+            carousel.addEventListener('mouseenter', () => {
+                isPaused = true;
+            });
+       
+            carousel.addEventListener('mouseleave', () => {
+                isPaused = false;
+            });
+        }
+       
+        let resizeTimer;
+        window.addEventListener('resize', () => {
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(() => {
+                updateCarousel();
+            }, 250);
+        });
+       
+        startAutoSlide();
+        updateCarousel();
+    </script>
+</body>
+
+</html>

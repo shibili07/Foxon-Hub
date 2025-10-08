@@ -1,0 +1,286 @@
+<br>
+<br>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoxonHub - Hero Section</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    
+    * {
+      font-family: 'Inter', sans-serif;
+    }
+
+    .gradient-bg {
+      background: linear-gradient(135deg, #00D7FF 0%, #0AA195 100%);
+    }
+
+    .hero-gradient {
+      background: linear-gradient(135deg, #f5f7ff 0%, #e8f0ff 50%, #dce7ff 100%);
+    }
+
+    .floating-badge {
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-20px);
+      }
+    }
+
+    .floating-badge:nth-child(2) {
+      animation-delay: 0.5s;
+    }
+
+    .floating-badge:nth-child(3) {
+      animation-delay: 1s;
+    }
+
+    .stat-card {
+      transition: all 0.3s ease;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .hero-image {
+      position: relative;
+      z-index: 10;
+    }
+
+    .pulse-ring {
+      animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        opacity: 1;
+      }
+      50% {
+        opacity: 0.5;
+      }
+    }
+
+    .slide-in-left {
+      animation: slideInLeft 0.8s ease-out;
+    }
+
+    @keyframes slideInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .slide-in-right {
+      animation: slideInRight 0.8s ease-out;
+    }
+
+    @keyframes slideInRight {
+      from {
+        opacity: 0;
+        transform: translateX(50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .fade-in-up {
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+
+<!-- Hero Section -->
+<section class="hero-gradient min-h-screen flex items-center py-12 sm:py-20 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      
+      <!-- Left Content -->
+      <div class="slide-in-left space-y-8 text-center lg:text-left">
+        <div class="space-y-6">
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold text-gray-900 leading-tight">
+            Crafting Career,
+            <span class="bg-clip-text text-transparent block mt-2" style="background-image: linear-gradient(to right, #00D7FF, #0AA195);">
+              Word by Word
+            </span>
+          </h1>
+          
+          <p class="text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            we specialize in creating tailored solutions for individuals aspiring to live, study, or work abroad. Our expert services are designed to make your journey seamless and stress-free.
+          </p>
+        </div>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+          <button class="gradient-bg text-white font-semibold px-8 py-4 rounded-full hover:shadow-2xl transform hover:scale-105 transition-all duration-300 text-lg">
+            Let's Talk
+          </button>
+          <button class="bg-white text-gray-700 font-semibold px-8 py-4 rounded-full hover:shadow-xl transform hover:scale-105 transition-all duration-300 border-2 border-gray-200 text-lg">
+            Start Project
+          </button>
+        </div>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-3 gap-4 sm:gap-8 pt-8 fade-in-up">
+          <div class="stat-card bg-white/80 backdrop-blur-sm rounded-2xl p-4 sm:p-6 shadow-lg">
+            <div class="text-3xl sm:text-4xl lg:text-5xl font-bold bg-clip-text text-transparent" style="background-image: linear-gradient(to right, #00D7FF, #0AA195);">
+              15+
+            </div>
+            <div class="text-xs sm:text-sm text-gray-600 mt-2 font-medium">
+              years<br class="hidden sm:block" /> experience
+            </div>
+          </div>
+
+          <div class="stat-card bg-white/80 backdrop-blur-sm rounded-2xl p-4 sm:p-6 shadow-lg">
+            <div class="text-3xl sm:text-4xl lg:text-5xl font-bold bg-clip-text text-transparent" style="background-image: linear-gradient(to right, #00D7FF, #0AA195);">
+              26K
+            </div>
+            <div class="text-xs sm:text-sm text-gray-600 mt-2 font-medium">
+              projects<br class="hidden sm:block" /> success
+            </div>
+          </div>
+
+          <div class="stat-card bg-white/80 backdrop-blur-sm rounded-2xl p-4 sm:p-6 shadow-lg">
+            <div class="text-3xl sm:text-4xl lg:text-5xl font-bold bg-clip-text text-transparent" style="background-image: linear-gradient(to right, #00D7FF, #0AA195);">
+              98%
+            </div>
+            <div class="text-xs sm:text-sm text-gray-600 mt-2 font-medium">
+              satisfied<br class="hidden sm:block" /> rate
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Content - Image & Badges -->
+      <div class="slide-in-right relative flex justify-center lg:justify-end">
+        <div class="relative w-full max-w-md lg:max-w-lg">
+          <!-- Main Image Container -->
+          <div class="relative z-10">
+            <!-- Background Decoration -->
+            <div class="absolute inset-0 bg-gradient-to-br from-purple-200 to-indigo-200 rounded-full blur-3xl opacity-30 animate-pulse"></div>
+            
+            <!-- Image Placeholder with Gradient -->
+            <div class="relative bg-gradient-to-br from-purple-100 to-indigo-100 rounded-3xl overflow-hidden shadow-2xl aspect-[3/4]">
+              <img src="/images/flight.gif" alt="Hero Image" class="absolute inset-0 w-full h-full object-cover">
+            </div>
+          </div>
+
+          <!-- Floating Badges -->
+          <!-- Badge 1 - Illustration -->
+          <div class="floating-badge absolute top-8 right-0 lg:-right-4 z-20">
+            <div class="bg-white rounded-2xl px-4 py-3 shadow-xl flex items-center space-x-3 border border-gray-100">
+              
+                <img src="/images/visa.png" alt="VISA ASSISTANCE" class="w-10 h-10 object-contain flex-shrink-0">
+  
+              <span class="font-semibold text-gray-800 whitespace-nowrap">ASSISTANCE</span>
+            </div>
+          </div>
+
+          <!-- Badge 2 - Graphic Design -->
+          <div class="floating-badge absolute top-1/3 right-0 lg:-right-8 z-20">
+            <div class="bg-white rounded-2xl px-4 py-3 shadow-xl flex items-center space-x-3 border border-gray-100">
+              <div class="w-10 h-10 bg-gradient-to-br from-cyan-400 to-blue-400 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 3h6l5 5v11a2 2 0 01-2 2H7a2 2 0 01-2-2V5a2 2 0 012-2z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6M9 16h6"/>
+                </svg>
+              </div>
+              <span class="font-semibold text-gray-800 whitespace-nowrap">CV CREATION</span>
+            </div>
+          </div>
+
+          <!-- Badge 3 - Creative Branding -->
+          <div class="floating-badge absolute bottom-16 right-0 lg:-right-4 z-20">
+            <div class="bg-white rounded-2xl px-4 py-3 shadow-xl flex items-center space-x-3 border border-gray-100">
+              
+                <img src="/images/plan2.png" alt="TRAVAL ESSANTIALS" class="w-10 h-10 object-contain">
+              
+              <span class="font-semibold text-gray-800 whitespace-nowrap">TRAVAL ESSANTIALS</span>
+            </div>
+          </div>
+
+          <!-- Decorative Elements -->
+          <div class="absolute -top-4 -left-4 w-20 h-20 bg-purple-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse"></div>
+          <div class="absolute -bottom-8 -right-8 w-32 h-32 bg-indigo-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+        Why Choose Us
+      </h2>
+      <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+        We deliver exceptional creative solutions that transform your vision into reality
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-gradient-to-br from-purple-50 to-indigo-50 rounded-3xl p-8 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+        <div class="w-16 h-16 gradient-bg rounded-2xl flex items-center justify-center mb-6">
+          <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+          </svg>
+        </div>
+        <h3 class="text-2xl font-bold text-gray-900 mb-3">Fast Delivery</h3>
+        <p class="text-gray-600">Quick turnaround times without compromising on quality. Your project delivered when you need it.</p>
+      </div>
+
+      <div class="bg-gradient-to-br from-pink-50 to-rose-50 rounded-3xl p-8 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+        <div class="w-16 h-16 bg-gradient-to-br from-pink-500 to-rose-500 rounded-2xl flex items-center justify-center mb-6">
+          <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <h3 class="text-2xl font-bold text-gray-900 mb-3">Premium Quality</h3>
+        <p class="text-gray-600">Top-tier creative work that exceeds expectations. Every detail crafted to perfection.</p>
+      </div>
+
+      <div class="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-3xl p-8 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+        <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-2xl flex items-center justify-center mb-6">
+          <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+          </svg>
+        </div>
+        <h3 class="text-2xl font-bold text-gray-900 mb-3">Expert Team</h3>
+        <p class="text-gray-600">Seasoned professionals with years of experience in creative design and branding.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

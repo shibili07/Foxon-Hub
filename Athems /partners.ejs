@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Europe Fair Carousel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/css/home.css">
+    <style>
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        
+        .course-card {
+            transition: all 0.3s ease;
+        }
+        
+        .course-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(59, 130, 246, 0.15);
+        }
+        
+        .btn-primary {
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+        
+        .btn-primary:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Reviews Carousel Styles */
+        .reviews-carousel-container {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .reviews-carousel-track {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+        
+        .review-card-slide {
+            min-width: 100%;
+            transition: all 0.3s ease;
+        }
+        
+        @media (min-width: 768px) {
+            .review-card-slide {
+                min-width: 50%;
+            }
+        }
+        
+        @media (min-width: 1024px) {
+            .review-card-slide {
+                min-width: 33.333%;
+            }
+        }
+        
+        .review-indicator {
+            transition: all 0.3s ease;
+        }
+        
+        .review-indicator.active {
+            background-color: #3b82f6;
+            width: 2rem;
+        }
+        
+        .partner-logo {
+            filter: grayscale(100%);
+            opacity: 0.6;
+            transition: all 0.3s ease;
+        }
+        
+        .partner-logo:hover {
+            filter: grayscale(0%);
+            opacity: 1;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body class="font-sans bg-white">
+    <header class="m-2 sm:m-4 md:m-6 lg:m-8 mb-6 sm:mb-8 md:mb-10 lg:mb-10 relative z-50">
+        <%- include('partials/header') %>
+    </header>
+    <br>
+    
+    <!-- Hero Carousel Section -->
+    <div class="max-w-[1600px] mx-auto px-4 py-6 sm:px-6 sm:py-8 md:py-12 lg:py-16 mt-2 sm:mt-3">
+        <div class="carousel-container relative z-0 overflow-hidden rounded-2xl">
+            <div class="carousel-inner relative overflow-hidden rounded-2xl">
+
+                <!-- Slide 1 -->
+                <div class="carousel-slide active rounded-2xl" data-slide="0">
+                    <div
+                        class="grid grid-cols-1 sm:grid-cols-2 gap-8 p-6 sm:p-8 md:p-10 lg:p-12 items-center bg-white/60 w-full h-full rounded-2xl">
+                        <div class="space-y-6">
+                            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+                                <span class="text-gray-900">Explore the</span>
+                                <span class="bg-clip-text text-transparent"
+                                    style="background-image: linear-gradient(90deg, #1e3a8a, #2563eb, #06b6d4);"> Europe
+                                    Fair</span><br>
+                                <span class="text-gray-900">Top Universities</span><br>
+                                <span class="text-gray-900">Coming to Your City!</span>
+                            </h1>
+                            <p class="text-gray-600 text-base sm:text-lg">
+                                Get ready to meet representatives from world-class universities across France, Germany,
+                                Ireland, and Spain — all in one place! The Europe Fair is your chance to explore study
+                                programs, scholarships, and career opportunities directly from university experts.
+                                Whether you're planning your bachelor's, master's, or post-study career path, this event
+                                gives you insider access to everything you need to study in Europe. Don't miss the
+                                opportunity to network, ask questions, and take the first step toward your global
+                                future.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span
+                                    class="px-3 py-1 rounded-full text-sm bg-blue-50 text-blue-700 border border-blue-100">Free
+                                    Entry</span>
+                                <span
+                                    class="px-3 py-1 rounded-full text-sm bg-blue-50 text-blue-700 border border-blue-100">Scholarship
+                                    Guidance</span>
+                                <span
+                                    class="px-3 py-1 rounded-full text-sm bg-blue-50 text-blue-700 border border-blue-100">On-spot
+                                    Counseling</span>
+                            </div>
+                            <div class="flex flex-wrap gap-4">
+                                <button
+                                    class="bg-gradient-to-r from-blue-700 to-cyan-500 hover:opacity-95 text-white px-6 sm:px-8 py-3 rounded-lg font-semibold shadow-md transition">
+                                    More Details
+                                </button>
+                                <button
+                                    class="border-2 border-blue-500 text-blue-700 hover:bg-blue-50 px-6 sm:px-8 py-3 rounded-lg font-semibold flex items-center gap-2 transition">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                        <path
+                                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884" />
+                                    </svg>
+                                    WhatsApp
+                                </button>
+                            </div>
+                        </div>
+                        <div class="relative h-full">
+                            <div class="relative rounded-2xl overflow-hidden shadow-2xl h-full">
+                                <img src="https://res.cloudinary.com/dppep2qcp/image/upload/v1759916283/jeshoots-com-mSESwdMZr-A-unsplash_kqdvmb.jpg" alt="Europe Fair"
+                                    class="image-placeholder">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent rounded-2xl">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-slide rounded-2xl" data-slide="1">
+                    <div
+                        class="grid grid-cols-1 sm:grid-cols-2 gap-8 p-6 sm:p-8 md:p-10 lg:p-12 items-center bg-white/60 w-full h-full rounded-2xl">
+                        <div class="space-y-6">
+                            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+                                <span class="text-gray-900">Discover Your</span>
+                                <span class="bg-clip-text text-transparent"
+                                    style="background-image: linear-gradient(90deg, #1e3a8a, #2563eb, #06b6d4);"> Future
+                                    Career</span><br>
+                                <span class="text-gray-900">in Europe</span>
+                            </h1>
+                            <p class="text-gray-600 text-base sm:text-lg">
+                                Step into a world of endless opportunities with Foxon Hub! We help you explore top
+                                European universities and guide you through every step — from picking the right program
+                                to securing scholarships and shaping your dream career abroad. Our team makes the entire
+                                process smooth, transparent, and stress-free so you can focus on what truly matters —
+                                your future. Whether you're aiming for the UK, Germany, France, or beyond, we'll connect
+                                you with the best academic paths and career options that align with your goals. Europe
+                                is full of possibilities — let's make your journey happen!
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span
+                                    class="px-3 py-1 rounded-full text-sm bg-blue-50 text-blue-700 border border-blue-100">Career
+                                    Coaching</span>
+                                <span
+                                    class="px-3 py-1 rounded-full text-sm bg-blue-50 text-blue-700 border border-blue-100">Scholarship
+                                    Roadmap</span>
+                                <span
+                                    class="px-3 py-1 rounded-full text-sm bg-blue-50 text-blue-700 border border-blue-100">Application
+                                    Review</span>
+                            </div>
+                            <div class="flex flex-wrap gap-4">
+                                <button
+                                    class="bg-gradient-to-r from-blue-700 to-cyan-500 hover:opacity-95 text-white px-6 sm:px-8 py-3 rounded-lg font-semibold shadow-md transition">
+                                    Register Now
+                                </button>
+                                <button
+                                    class="border-2 border-blue-500 text-blue-700 hover:bg-blue-50 px-6 sm:px-8 py-3 rounded-lg font-semibold transition">
+                                    Learn More
+                                </button>
+                            </div>
+                        </div>
+                        <div class="relative h-full">
+                            <div class="relative rounded-2xl overflow-hidden shadow-2xl h-full">
+                                <img src="https://res.cloudinary.com/dppep2qcp/image/upload/v1759916283/geojango-maps-CWbbJW_7Fsw-unsplash_mc0nxx.jpg" alt="Europe Fair"
+                                    class="image-placeholder">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent rounded-2xl">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-slide rounded-2xl" data-slide="2">
+                    <div
+                        class="grid grid-cols-1 sm:grid-cols-2 gap-8 p-6 sm:p-8 md:p-10 lg:p-12 items-center bg-white/60 w-full h-full rounded-2xl">
+                        <div class="space-y-6 text-center sm:text-left max-w-2xl">
+                            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight">
+                                <span class="text-gray-900">Get Your Study Visa with </span><br>
+                                <span class="bg-clip-text text-transparent"
+                                    style="background-image: linear-gradient(90deg, #1e3a8a, #2563eb, #06b6d4);">Foxon
+                                    Hub</span>
+                            </h1>
+                            <p class="text-gray-600 text-base sm:text-lg max-w-xl">
+                                Start your global education journey the smart way. Foxon Hub helps students secure study
+                                visas with expert guidance, document assistance, and scholarship insights. Our team
+                                walks you through every step — from choosing the right university to submitting flawless
+                                paperwork. We make sure your visa process is smooth, stress-free, and fully legit. Plus,
+                                you'll get personal counseling to help plan your academic and career goals abroad.
+                                Whether you're dreaming of the UK, Canada, Australia, or beyond — Foxon Hub turns those
+                                dreams into a ticket to your future.
+                            </p>
+                            <div class="flex flex-wrap justify-center sm:justify-start gap-4">
+                                <button
+                                    class="bg-gradient-to-r from-blue-700 to-cyan-500 hover:opacity-95 text-white px-6 sm:px-8 py-3 rounded-lg font-semibold shadow-md transition focus:outline-none focus:ring-2 focus:ring-blue-400">
+                                    Book Consultation
+                                </button>
+                                <button
+                                    class="border-2 border-blue-500 text-blue-700 hover:bg-blue-50 px-6 sm:px-8 py-3 rounded-lg font-semibold transition focus:outline-none focus:ring-2 focus:ring-blue-200">
+                                    View Schedule
+                                </button>
+                            </div>
+                        </div>
+                        <div class="relative h-full">
+                            <div class="relative rounded-2xl overflow-hidden shadow-2xl h-full">
+                                <img src="https://res.cloudinary.com/dppep2qcp/image/upload/v1759916283/Blue_and_White_Modern_Student_Study_Visa_Services_Instagram_Post_2_Edited_aygdkr.png"
+                                    alt="Europe Fair" class="image-placeholder">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent rounded-2xl">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dots Navigation -->
+            <div class="absolute bottom-4 sm:bottom-6 left-1/2 transform -translate-x-1/2 flex gap-3 z-10">
+                <button class="dot w-3 h-3 rounded-full bg-gray-400" data-slide="0"></button>
+                <button class="dot w-3 h-3 rounded-full bg-gray-400" data-slide="1"></button>
+                <button class="dot w-3 h-3 rounded-full bg-gray-400" data-slide="2"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <div class="bg-white min-h-screen py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <!-- Header Section -->
+            <div class="text-center mb-16 animate-fade-in-up">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6 gradient-text">
+                    Explore Our Services
+                </h1>
+                <p class="text-gray-600 text-lg md:text-xl max-w-3xl mx-auto">
+                    Our visa experts guide you through every step of the process.
+                    We ensure a smooth, hassle-free journey from application to approval.
+                </p>
+            </div>
+    
+            <!-- Course Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Course Card 1 -->
+                <div class="course-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center">
+                        <svg class="w-24 h-24 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <span class="inline-block bg-blue-100 text-blue-600 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+                            Development
+                        </span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Web Development</h3>
+                        <p class="text-gray-600 mb-4">
+                            Master HTML, CSS, JavaScript, and modern frameworks to build stunning websites.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm text-gray-500">12 Weeks</span>
+                            <span class="text-sm text-gray-500">• 48 Lessons</span>
+                        </div>
+                        <button class="btn-primary w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+    
+                <!-- Course Card 2 -->
+                <div class="course-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-indigo-400 to-indigo-600 flex items-center justify-center">
+                        <svg class="w-24 h-24 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <span class="inline-block bg-indigo-100 text-indigo-600 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+                            Design
+                        </span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">UI/UX Design</h3>
+                        <p class="text-gray-600 mb-4">
+                            Create beautiful, user-centered designs with industry-standard tools and techniques.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm text-gray-500">10 Weeks</span>
+                            <span class="text-sm text-gray-500">• 40 Lessons</span>
+                        </div>
+                        <button class="btn-primary w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+    
+                <!-- Course Card 3 -->
+                <div class="course-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-cyan-400 to-cyan-600 flex items-center justify-center">
+                        <svg class="w-24 h-24 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <span class="inline-block bg-cyan-100 text-cyan-600 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+                            Data Science
+                        </span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Data Analytics</h3>
+                        <p class="text-gray-600 mb-4">
+                            Learn to analyze data, create insights, and make data-driven decisions.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm text-gray-500">14 Weeks</span>
+                            <span class="text-sm text-gray-500">• 56 Lessons</span>
+                        </div>
+                        <button class="btn-primary w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+    
+                <!-- Course Card 4 -->
+                <div class="course-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center">
+                        <svg class="w-24 h-24 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <span class="inline-block bg-purple-100 text-purple-600 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+                            Mobile
+                        </span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Mobile Development</h3>
+                        <p class="text-gray-600 mb-4">
+                            Build native and cross-platform mobile apps for iOS and Android devices.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm text-gray-500">16 Weeks</span>
+                            <span class="text-sm text-gray-500">• 64 Lessons</span>
+                        </div>
+                        <button class="btn-primary w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+    
+                <!-- Course Card 5 -->
+                <div class="course-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-pink-400 to-pink-600 flex items-center justify-center">
+                        <svg class="w-24 h-24 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <span class="inline-block bg-pink-100 text-pink-600 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+                            Marketing
+                        </span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Digital Marketing</h3>
+                        <p class="text-gray-600 mb-4">
+                            Master SEO, social media, content marketing, and online advertising strategies.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm text-gray-500">8 Weeks</span>
+                            <span class="text-sm text-gray-500">• 32 Lessons</span>
+                        </div>
+                        <button class="btn-primary w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+    
+                <!-- Course Card 6 -->
+                <div class="course-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center">
+                        <svg class="w-24 h-24 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <span class="inline-block bg-green-100 text-green-600 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+                            Business
+                        </span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Project Management</h3>
+                        <p class="text-gray-600 mb-4">
+                            Learn agile methodologies, team leadership, and project delivery best practices.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm text-gray-500">10 Weeks</span>
+                            <span class="text-sm text-gray-500">• 40 Lessons</span>
+                        </div>
+                        <button class="btn-primary w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- CTA Section -->
+            <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
