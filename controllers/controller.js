@@ -6,3 +6,12 @@ export const home = async (req,res) =>{
     }
 }
 
+export const tester = async (req,res) =>{
+    try {
+        res.render("tester")
+    } catch (error) {
+        console.log(error)
+    }
+}
+
+

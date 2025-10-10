@@ -121,20 +121,25 @@
 }
 
 .dot {
-    transition: all 0.4s ease;
+    width: 10px;   /* smaller base size */
+    height: 10px;
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), 
+                background-color 0.35s cubic-bezier(0.4, 0, 0.2, 1);
     border-radius: 9999px;
+    background-color: #ccc; /* optional default color */
 }
 
 .dot.active {
-    background-color: #1e40af;
-    width: 2.5rem;
-    transform: scale(1.2);
+  background-color: #3b82f6; /* blue-500 */
+  transform: scale(1.25);
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.5);
 }
 
+
 .dot:hover {
-    background-color: #3b82f6;
     transform: scale(1.1);
 }
+
 
 /* Button hover effects */
 .btn-primary {
@@ -168,3 +173,17 @@
     transform: scale(1.05);
 }
 
+
+
+  /* make all logos grayscale + smooth hover transition */
+  .partner-logo {
+    filter: grayscale(100%);
+    opacity: 0.8;
+    transition: all 0.4s ease;
+  }
+
+  .partner-logo:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+    transform: scale(1.05);
+  }
